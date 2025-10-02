@@ -10,7 +10,7 @@ function Home() {
         style={{
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-       
+          height: '200px',
         }}
       >
         <h1 className="text-center mb-2 text-white sticky-top">

@@ -1,5 +1,5 @@
 
-import logo from './logo.svg';
+
 import './App.css';
 import React from 'react';
 import Header from './component/Header';
@@ -11,6 +11,8 @@ import Intro from './component/Intro';
 import Study from './component/Study';
 import Enquiry from './component/Enquiry';
 import Education from './Education';
+import Card from './component/Card';
+
 
 function App() {
   return (
@@ -23,6 +25,7 @@ function App() {
       <Education/>
       <Enquiry/>
        <Footer/>
+       <Card/>
       {/* <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>

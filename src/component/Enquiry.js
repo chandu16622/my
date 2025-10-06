@@ -4,7 +4,7 @@ function Enquiry() {
   return (
     <div>
           <section id="contact" class="container my-5">
-        <h2 class="text-center mb-4 text-black">Inquiry Form</h2>
+        <h2 class="text-center mb-4 text-black">Enquiry Form</h2>
         <form class="p-4 shadow rounded bg-white ">
             <div class="row ">
                 <div class="col-md-6">

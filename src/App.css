@@ -36,3 +36,22 @@
     transform: rotate(360deg);
   }
 }
+.sticky-top{
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+footer{
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+
+}
+.card {
+  height: 100%;
+}

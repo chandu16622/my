@@ -6,14 +6,15 @@ function Home() {
     
      <header>
       <div
-        className="bg-info text-center text-white p-5"
+        className="bg-info text-center text-white p-5 sticky-top"
         style={{
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           height: '200px',
+         
         }}
       >
-        <h1 className="text-center mb-2 text-white sticky-top">
+        <h1 className="text-center mb-2 text-white">
           Welcome to My Portfolio
         </h1>
         <p className="lead text-center p-3 mb-4 text-black">

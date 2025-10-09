@@ -8,7 +8,7 @@ function Education() {
   ];
     return (
         <div>
-            <section id="Education" className="container my-5">
+            <section id="Education" className="container my-5 ">
                 <h2 className="text-center mb-4">Education</h2>
                 <div className="table-responsive">
                     <table className="table table-bordered table-striped text-center">
@@ -20,7 +20,7 @@ function Education() {
                             </tr>
                         </thead>
                         <tbody>
-                            {/* Dynamically generate table rows from the array */}
+                           
                             {educationData.map((item, index) => (
                                 <tr key={index}>
                                     <td>{item.course}</td>

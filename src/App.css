@@ -45,6 +45,7 @@ footer{
   position: fixed;
   bottom: 0;
   width: 100%;
+  background-color:cyan;
 
 }
 .card-img-top {
@@ -55,3 +56,9 @@ footer{
 .card {
   height: 100%;
 }
+.card:hover{
+  transform: scale(1.1);
+
+}
+
+

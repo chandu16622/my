@@ -15,7 +15,7 @@ function Header() {
 
           <div className="collapse navbar-collapse" id="navbarNav">
             <div className="navbar-nav ms-auto">
-               <Link className="nav-link text-primary" to="/">Home</Link>
+              <Link className="nav-link text-primary" to="/">Home</Link>
               <Link className="nav-link text-primary" to="/Intro">Intro</Link>
               <Link className="nav-link text-primary" to="/education">Education</Link>
               <Link className="nav-link text-primary" to="/Study">Study</Link>

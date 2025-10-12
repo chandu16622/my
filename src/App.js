@@ -33,7 +33,7 @@ function App() {
     <Router>
 
       <div className="App">
-        <Header />
+        {<Header /> }
         <Routes>
           {/* <Route path='/' element={<AllComponents />} /> */}
           <Route path="/" element={<Home />} />
@@ -44,9 +44,9 @@ function App() {
           <Route path="/Card" element={<Card />} />
 
         </Routes>
-           <Footer />
-         </div>
-      
+        <Footer />
+      </div>
+
 
     </Router>
 
